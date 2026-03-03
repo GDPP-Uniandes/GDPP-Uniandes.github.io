@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GDPP - Universidad de los Andes</title>
+    <meta name="description" content="Sitio web del Grupo de Diseño de Productos y Procesos (GDPP) de la Universidad de los Andes. Transformamos la investigación en soluciones reales para Colombia." />
+    <meta name="keywords" content="GDPP, diseño de procesos, investigación aplicada, Universidad de los Andes, ingeniería química, Colombia" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500&display=swap" rel="stylesheet">
+    
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'carbon': '#1d1d1b',
+              'blue-main': '#3684c4',
+              'blue-medium': '#4e8ec9',
+              'blue-light': '#6ebcd5',
+              'blue-bright': '#6fb6e5',
+            },
+            fontFamily: {
+              'teko': ['Teko', 'sans-serif'],
+              'helvetica': ['Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Simple scrollbar styling */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4e8ec9;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #3684c4;
+      }
+    </style>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
